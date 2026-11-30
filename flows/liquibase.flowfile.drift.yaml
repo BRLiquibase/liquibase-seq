@@ -4,13 +4,14 @@
 ### Liquibase version: 6.0.2
 ###
 ### Set outside this file:
-###   LB_DB            solstice or seqdatamart
+###   LB_DB            solstice or seqdatamart (default: solstice)
 ###   LB_DB_TYPE       postgresql or mssql
 ###   LB_ENVIRONMENT   DEV, QA or PROD
 ###   SNAPSHOT_DIR     a folder that keeps its files between runs. Relative path only.
 ###
 
 globalVariables:
+  LB_DB: "${LB_DB:-solstice}"
   LB_DB_TYPE: "${LB_DB_TYPE:-postgresql}"
   LB_ENVIRONMENT: "${LB_ENVIRONMENT:-DEV}"
   SNAPSHOT_DIR: "${SNAPSHOT_DIR:-snapshots}"
